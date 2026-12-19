@@ -1,0 +1,6 @@
+{
+  "name": "Coming Fast Scaffolding — Coulsdon & Surrey",
+  "description": "Fast, safe domestic, commercial, and specialist access scaffolding across Chipstead, Coulsdon, and Surrey. CISRS accredited, NVQ Level 2 qualified, and open 24 hours.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
